@@ -1,0 +1,684 @@
+<mxfile host="app.diagrams.net" pages="6">
+  <diagram name="theater " id="g1LlwFeIL9uzwZiyZt19">
+    <mxGraphModel dx="1858" dy="-31" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CjGBf3ppxD8g_PpbrTy4-1" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="597.0877192982457" width="1034.4186046511627" x="310" y="1380.0022807017542" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-46" parent="CjGBf3ppxD8g_PpbrTy4-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;fontSize=19;fontStyle=1;" value="Theater (театры)" vertex="1">
+          <mxGeometry height="39.368421052631575" width="355.5813953488372" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-47" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=19;" value="Большой театр" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" y="52.491228070175566" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-48" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=19;align=left;spacingLeft=8;" value="id = 1&#xa;city = Москва&#xa;capacity = 2500" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" y="91.85964912280701" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-49" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=19;" value="Малый театр" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="355.5813953488372" y="52.491228070175566" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-50" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=19;align=left;spacingLeft=8;" value="id = 2&#xa;city = Москва&#xa;capacity = 1200" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="355.5813953488372" y="91.85964912280701" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-51" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=19;" value="Театр им. Вахтангова" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="711.1627906976744" y="52.491228070175566" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-52" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=19;align=left;spacingLeft=8;" value="id = 3&#xa;city = Москва&#xa;capacity = 1050" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="711.1627906976744" y="91.85964912280701" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-53" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=19;" value="МХАТ им. Горького" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" y="196.84210526315792" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-54" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=19;align=left;spacingLeft=8;" value="id = 4&#xa;city = Москва&#xa;capacity = 1400" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" y="236.21052631578937" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-55" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=19;" value="Театр на Таганке" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="355.5813953488372" y="196.84210526315792" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-56" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=19;align=left;spacingLeft=8;" value="id = 5&#xa;city = Москва&#xa;capacity = 900" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="355.5813953488372" y="236.21052631578937" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-57" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=19;" value="Александринский театр" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="711.1627906976744" y="196.84210526315792" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-58" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=19;align=left;spacingLeft=8;" value="id = 6&#xa;city = Санкт-Петербург&#xa;capacity = 1500" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="711.1627906976744" y="236.21052631578937" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-59" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=19;" value="Мариинский театр" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" y="341.19298245614027" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-60" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=19;align=left;spacingLeft=8;" value="id = 7&#xa;city = Санкт-Петербург&#xa;capacity = 2000" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" y="380.56140350877195" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-61" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=19;" value="Театр Сатиры" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="355.5813953488372" y="341.19298245614027" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-62" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=19;align=left;spacingLeft=8;" value="id = 8&#xa;city = Москва&#xa;capacity = 1100" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="355.5813953488372" y="380.56140350877195" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-63" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=19;" value="Ленком" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="711.1627906976744" y="341.19298245614027" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-64" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=19;align=left;spacingLeft=8;" value="id = 9&#xa;city = Москва&#xa;capacity = 1300" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="711.1627906976744" y="380.56140350877195" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-65" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=19;" value="Театр им. Пушкина" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" y="485.54385964912285" as="geometry" />
+        </mxCell>
+        <mxCell id="jlcwauy_YnSJ7j-G5QXT-66" parent="CjGBf3ppxD8g_PpbrTy4-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=19;align=left;spacingLeft=8;" value="id = 10&#xa;city = Москва&#xa;capacity = 800" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" y="524.9122807017543" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="SAkrcTaqiJANlnrVQH9N" name="viewer ">
+    <mxGraphModel dx="2555" dy="1565" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="j0JO6R8Vta4chyTGAWQT-1" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="597.0877192982455" width="1034.4186046511627" x="310" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-1" parent="j0JO6R8Vta4chyTGAWQT-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;fontSize=19;fontStyle=1;" value="Viewer (зрители)" vertex="1">
+          <mxGeometry height="39.368421052631575" width="355.5813953488372" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-2" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=19;" value="Иванов Иван" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" y="52.49122807017545" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-3" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=19;align=left;spacingLeft=8;" value="id = 1&#xa;age = 25&#xa;city = Москва" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" y="91.85964912280701" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-4" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=19;" value="Петров Пётр" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="355.5813953488372" y="52.49122807017545" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-5" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=19;align=left;spacingLeft=8;" value="id = 2&#xa;age = 30&#xa;city = Москва" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="355.5813953488372" y="91.85964912280701" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-6" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=19;" value="Сидорова Анна" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="711.1627906976744" y="52.49122807017545" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-7" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=19;align=left;spacingLeft=8;" value="id = 3&#xa;age = 22&#xa;city = Санкт-Петербург" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="711.1627906976744" y="91.85964912280701" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-8" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=19;" value="Кузнецов Сергей" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" y="196.84210526315792" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-9" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=19;align=left;spacingLeft=8;" value="id = 4&#xa;age = 35&#xa;city = Москва" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" y="236.21052631578948" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-10" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=19;" value="Смирнова Ольга" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="355.5813953488372" y="196.84210526315792" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-11" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=19;align=left;spacingLeft=8;" value="id = 5&#xa;age = 28&#xa;city = Казань" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="355.5813953488372" y="236.21052631578948" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-12" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=19;" value="Васильев Дмитрий" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="711.1627906976744" y="196.84210526315792" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-13" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=19;align=left;spacingLeft=8;" value="id = 6&#xa;age = 40&#xa;city = Москва" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="711.1627906976744" y="236.21052631578948" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-14" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=19;" value="Николаева Елена" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" y="341.19298245614027" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-15" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=19;align=left;spacingLeft=8;" value="id = 7&#xa;age = 27&#xa;city = Санкт-Петербург" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" y="380.56140350877195" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-16" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=19;" value="Морозов Алексей" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="355.5813953488372" y="341.19298245614027" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-17" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=19;align=left;spacingLeft=8;" value="id = 8&#xa;age = 33&#xa;city = Москва" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="355.5813953488372" y="380.56140350877195" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-18" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=19;" value="Фёдорова Мария" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="711.1627906976744" y="341.19298245614027" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-19" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=19;align=left;spacingLeft=8;" value="id = 9&#xa;age = 29&#xa;city = Казань" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="711.1627906976744" y="380.56140350877195" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-20" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=19;" value="Попов Николай" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" y="485.54385964912285" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-21" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=19;align=left;spacingLeft=8;" value="id = 10&#xa;age = 45&#xa;city = Москва" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" y="524.9122807017543" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-22" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=19;" value="Алексеева Дарья" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="355.5813953488372" y="485.54385964912285" as="geometry" />
+        </mxCell>
+        <mxCell id="_PM82OEa72jJ2sMhFsxg-23" parent="j0JO6R8Vta4chyTGAWQT-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=19;align=left;spacingLeft=8;" value="id = 11&#xa;age = 31&#xa;city = Санкт-Петербург" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="355.5813953488372" y="524.9122807017543" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="sIqFy-raxfiJFeep0F1N" name="performance ">
+    <mxGraphModel dx="2044" dy="1252" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-22" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="597.0877192982455" width="1034.4186046511627" x="300" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-1" parent="JW-QkS3WKCaz7UzYLu3n-22" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;fontSize=19;fontStyle=1;" value="Performance (спектакли)" vertex="1">
+          <mxGeometry height="39.368421052631575" width="452.55813953488376" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-2" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=19;" value="Гамлет" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" y="52.49122807017545" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-3" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=19;align=left;spacingLeft=8;" value="id = 1&#xa;genre = Трагедия&#xa;duration = 180 мин" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" y="91.85964912280701" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-4" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=19;" value="Ромео и Джульетта" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="355.5813953488372" y="52.49122807017545" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-5" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=19;align=left;spacingLeft=8;" value="id = 2&#xa;genre = Трагедия&#xa;duration = 150 мин" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="355.5813953488372" y="91.85964912280701" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-6" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=19;" value="Вишнёвый сад" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="711.1627906976744" y="52.49122807017545" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-7" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=19;align=left;spacingLeft=8;" value="id = 3&#xa;genre = Драма&#xa;duration = 160 мин" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="711.1627906976744" y="91.85964912280701" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-8" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=19;" value="Три сестры" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" y="196.84210526315792" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-9" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=19;align=left;spacingLeft=8;" value="id = 4&#xa;genre = Драма&#xa;duration = 170 мин" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" y="236.21052631578937" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-10" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=19;" value="Ревизор" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="355.5813953488372" y="196.84210526315792" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-11" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=19;align=left;spacingLeft=8;" value="id = 5&#xa;genre = Комедия&#xa;duration = 140 мин" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="355.5813953488372" y="236.21052631578937" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-12" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=19;" value="Чайка" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="711.1627906976744" y="196.84210526315792" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-13" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=19;align=left;spacingLeft=8;" value="id = 6&#xa;genre = Драма&#xa;duration = 150 мин" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="711.1627906976744" y="236.21052631578937" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-14" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=19;" value="Мастер и Маргарита" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" y="341.1929824561405" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-15" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=19;align=left;spacingLeft=8;" value="id = 7&#xa;genre = Мистика&#xa;duration = 200 мин" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" y="380.5614035087717" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-16" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=19;" value="Дядя Ваня" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="355.5813953488372" y="341.1929824561405" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-17" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=19;align=left;spacingLeft=8;" value="id = 8&#xa;genre = Драма&#xa;duration = 150 мин" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="355.5813953488372" y="380.5614035087717" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-18" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=19;" value="Евгений Онегин" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" x="711.1627906976744" y="341.1929824561405" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-19" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=19;align=left;spacingLeft=8;" value="id = 9&#xa;genre = Опера&#xa;duration = 180 мин" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" x="711.1627906976744" y="380.5614035087717" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-20" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=19;" value="Борис Годунов" vertex="1">
+          <mxGeometry height="39.368421052631575" width="323.25581395348837" y="485.5438596491226" as="geometry" />
+        </mxCell>
+        <mxCell id="JW-QkS3WKCaz7UzYLu3n-21" parent="JW-QkS3WKCaz7UzYLu3n-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=19;align=left;spacingLeft=8;" value="id = 10&#xa;genre = Драма&#xa;duration = 190 мин" vertex="1">
+          <mxGeometry height="72.17543859649122" width="323.25581395348837" y="524.9122807017543" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="QSof9mevl8cBLWDDqTGN" name="hosts">
+    <mxGraphModel dx="1572" dy="963" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-37" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="735" width="780" x="30" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-1" parent="JxPMkB3akuKLBEzo1mcW-37" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=16;fontStyle=1;" value="Hosts: Theater → Performance (театр ставит спектакль)" vertex="1">
+          <mxGeometry height="30" width="600" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-2" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=11;" value="Большой театр" vertex="1">
+          <mxGeometry height="30" width="190" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-3" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=10;align=left;spacingLeft=8;" value="id=1, Москва, cap=2500" vertex="1">
+          <mxGeometry height="30" width="190" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-4" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=11;" value="Малый театр" vertex="1">
+          <mxGeometry height="30" width="190" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-5" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=10;align=left;spacingLeft=8;" value="id=2, Москва, cap=1200" vertex="1">
+          <mxGeometry height="30" width="190" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-6" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=11;" value="Театр им. Вахтангова" vertex="1">
+          <mxGeometry height="30" width="190" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-7" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=10;align=left;spacingLeft=8;" value="id=3, Москва, cap=1050" vertex="1">
+          <mxGeometry height="30" width="190" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-8" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=11;" value="Театр на Таганке" vertex="1">
+          <mxGeometry height="30" width="190" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-9" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=10;align=left;spacingLeft=8;" value="id=5, Москва, cap=900" vertex="1">
+          <mxGeometry height="30" width="190" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-10" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=11;" value="Александринский театр" vertex="1">
+          <mxGeometry height="30" width="190" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-11" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=10;align=left;spacingLeft=8;" value="id=6, СПб, cap=1500" vertex="1">
+          <mxGeometry height="30" width="190" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-12" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=11;" value="Мариинский театр" vertex="1">
+          <mxGeometry height="30" width="190" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-13" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=10;align=left;spacingLeft=8;" value="id=7, СПб, cap=2000" vertex="1">
+          <mxGeometry height="30" width="190" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-14" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="Гамлет" vertex="1">
+          <mxGeometry height="30" width="200" x="580" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-15" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" value="id=1, Трагедия, 180 мин" vertex="1">
+          <mxGeometry height="30" width="200" x="580" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-16" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="Ромео и Джульетта" vertex="1">
+          <mxGeometry height="30" width="200" x="580" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-17" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" value="id=2, Трагедия, 150 мин" vertex="1">
+          <mxGeometry height="30" width="200" x="580" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-18" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="Вишнёвый сад" vertex="1">
+          <mxGeometry height="30" width="200" x="580" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-19" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" value="id=3, Драма, 160 мин" vertex="1">
+          <mxGeometry height="30" width="200" x="580" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-20" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="Ревизор" vertex="1">
+          <mxGeometry height="30" width="200" x="580" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-21" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" value="id=5, Комедия, 140 мин" vertex="1">
+          <mxGeometry height="30" width="200" x="580" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-22" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="Мастер и Маргарита" vertex="1">
+          <mxGeometry height="30" width="200" x="580" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-23" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" value="id=7, Мистика, 200 мин" vertex="1">
+          <mxGeometry height="30" width="200" x="580" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-24" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="Евгений Онегин" vertex="1">
+          <mxGeometry height="30" width="200" x="580" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-25" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" value="id=9, Опера, 180 мин" vertex="1">
+          <mxGeometry height="30" width="200" x="580" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-26" edge="1" parent="JxPMkB3akuKLBEzo1mcW-37" source="JxPMkB3akuKLBEzo1mcW-3" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#6a9153;fontColor=#6a9153;fontSize=9;align=center;" target="JxPMkB3akuKLBEzo1mcW-15" value="[Hosts]&#xa;premiereDate=2025-02-01&#xa;showCount=10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-27" edge="1" parent="JxPMkB3akuKLBEzo1mcW-37" source="JxPMkB3akuKLBEzo1mcW-5" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#6a9153;fontColor=#6a9153;fontSize=9;align=center;" target="JxPMkB3akuKLBEzo1mcW-17" value="[Hosts]&#xa;premiereDate=2025-03-01&#xa;showCount=20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-28" edge="1" parent="JxPMkB3akuKLBEzo1mcW-37" source="JxPMkB3akuKLBEzo1mcW-7" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#6a9153;fontColor=#6a9153;fontSize=9;align=center;" target="JxPMkB3akuKLBEzo1mcW-19" value="[Hosts]&#xa;premiereDate=2025-04-01&#xa;showCount=30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-29" edge="1" parent="JxPMkB3akuKLBEzo1mcW-37" source="JxPMkB3akuKLBEzo1mcW-9" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#6a9153;fontColor=#6a9153;fontSize=9;align=center;" target="JxPMkB3akuKLBEzo1mcW-21" value="[Hosts]&#xa;premiereDate=2025-06-01&#xa;showCount=50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-30" edge="1" parent="JxPMkB3akuKLBEzo1mcW-37" source="JxPMkB3akuKLBEzo1mcW-11" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#6a9153;fontColor=#6a9153;fontSize=9;align=center;" target="JxPMkB3akuKLBEzo1mcW-23" value="[Hosts]&#xa;premiereDate=2024-11-01&#xa;showCount=50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-31" edge="1" parent="JxPMkB3akuKLBEzo1mcW-37" source="JxPMkB3akuKLBEzo1mcW-13" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#6a9153;fontColor=#6a9153;fontSize=9;align=center;" target="JxPMkB3akuKLBEzo1mcW-25" value="[Hosts]&#xa;premiereDate=2025-10-01&#xa;showCount=90">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-32" edge="1" parent="JxPMkB3akuKLBEzo1mcW-37" source="JxPMkB3akuKLBEzo1mcW-3" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;strokeColor=#b85450;fontColor=#b85450;fontSize=9;align=center;dashed=1;" target="JxPMkB3akuKLBEzo1mcW-19" value="[Hosts]&#xa;premiereDate=2024-09-15&#xa;showCount=40">
+          <mxGeometry relative="1" x="-0.1492" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="380" y="99" />
+              <mxPoint x="380" y="269" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-33" edge="1" parent="JxPMkB3akuKLBEzo1mcW-37" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.7;exitDx=0;exitDy=0;entryX=0.01;entryY=0.923;entryDx=0;entryDy=0;strokeColor=#b85450;fontColor=#b85450;fontSize=9;align=center;dashed=1;entryPerimeter=0;" target="JxPMkB3akuKLBEzo1mcW-14" value="[Hosts]&#xa;premiereDate=2025-01-20&#xa;showCount=30">
+          <mxGeometry relative="1" x="-0.0222" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="190" y="278" />
+              <mxPoint x="440" y="278" />
+              <mxPoint x="440" y="78" />
+              <mxPoint x="582" y="78" />
+            </Array>
+            <mxPoint x="189.97" y="290" as="sourcePoint" />
+            <mxPoint x="579.97" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-34" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=11;fontColor=#333333;" value="Легенда:" vertex="1">
+          <mxGeometry height="30" width="350" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="JxPMkB3akuKLBEzo1mcW-35" parent="JxPMkB3akuKLBEzo1mcW-37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=10;align=left;spacingLeft=8;" value="— зелёный: основная постановка (из INSERT по ID=ID)&#xa;- - красный пунктир: дополнительная постановка (доп. INSERT)" vertex="1">
+          <mxGeometry height="45" width="350" y="690" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="LkOwe4F0S8b8E9CQc-eb" name="visits">
+    <mxGraphModel dx="1858" dy="1138" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-45" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="955" width="800" x="20" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-1" parent="4ptyutaTLRRNjzL9UeCB-45" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=16;fontStyle=1;" value="Visits: Viewer → Performance (зритель посещает спектакль)" vertex="1">
+          <mxGeometry height="30" width="700" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-2" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;" value="Иванов Иван" vertex="1">
+          <mxGeometry height="30" width="190" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-3" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=10;align=left;spacingLeft=8;" value="id=1, 25 лет, Москва" vertex="1">
+          <mxGeometry height="30" width="190" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-4" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;" value="Петров Пётр" vertex="1">
+          <mxGeometry height="30" width="190" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-5" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=10;align=left;spacingLeft=8;" value="id=2, 30 лет, Москва" vertex="1">
+          <mxGeometry height="30" width="190" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-6" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;" value="Сидорова Анна" vertex="1">
+          <mxGeometry height="30" width="190" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-7" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=10;align=left;spacingLeft=8;" value="id=3, 22 года, СПб" vertex="1">
+          <mxGeometry height="30" width="190" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-8" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;" value="Кузнецов Сергей" vertex="1">
+          <mxGeometry height="30" width="190" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-9" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=10;align=left;spacingLeft=8;" value="id=4, 35 лет, Москва" vertex="1">
+          <mxGeometry height="30" width="190" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-10" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;" value="Смирнова Ольга" vertex="1">
+          <mxGeometry height="30" width="190" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-11" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=10;align=left;spacingLeft=8;" value="id=5, 28 лет, Казань" vertex="1">
+          <mxGeometry height="30" width="190" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-12" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;" value="Васильев Дмитрий" vertex="1">
+          <mxGeometry height="30" width="190" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-13" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=10;align=left;spacingLeft=8;" value="id=6, 40 лет, Москва" vertex="1">
+          <mxGeometry height="30" width="190" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-14" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;" value="Николаева Елена" vertex="1">
+          <mxGeometry height="30" width="190" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-15" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=10;align=left;spacingLeft=8;" value="id=7, 27 лет, СПб" vertex="1">
+          <mxGeometry height="30" width="190" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-16" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;" value="Морозов Алексей" vertex="1">
+          <mxGeometry height="30" width="190" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-17" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=10;align=left;spacingLeft=8;" value="id=8, 33 года, Москва" vertex="1">
+          <mxGeometry height="30" width="190" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-18" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="Гамлет" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-19" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" value="id=1, Трагедия, 180 мин" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-20" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="Ромео и Джульетта" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-21" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" value="id=2, Трагедия, 150 мин" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-22" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="Три сестры" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-23" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" value="id=4, Драма, 170 мин" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-24" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="Ревизор" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-25" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" value="id=5, Комедия, 140 мин" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-26" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="Мастер и Маргарита" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-27" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" value="id=7, Мистика, 200 мин" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-28" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="Дядя Ваня" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-29" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" value="id=8, Драма, 150 мин" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-30" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="Евгений Онегин" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-31" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" value="id=9, Опера, 180 мин" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-32" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="Борис Годунов" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-33" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;align=left;spacingLeft=8;" value="id=10, Драма, 190 мин" vertex="1">
+          <mxGeometry height="30" width="200" x="600" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-34" edge="1" parent="4ptyutaTLRRNjzL9UeCB-45" source="4ptyutaTLRRNjzL9UeCB-3" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#6a9153;fontColor=#6a9153;fontSize=9;align=center;" target="4ptyutaTLRRNjzL9UeCB-19" value="[Visits]&#xa;date=2025-03-10&#xa;rating=9&#xa;price=1200.00₽">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-35" edge="1" parent="4ptyutaTLRRNjzL9UeCB-45" source="4ptyutaTLRRNjzL9UeCB-3" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.8;exitDx=0;exitDy=0;entryX=0;entryY=0.2;entryDx=0;entryDy=0;strokeColor=#6a9153;fontColor=#6a9153;fontSize=9;align=center;" target="4ptyutaTLRRNjzL9UeCB-21" value="[Visits]&#xa;date=2025-03-18&#xa;rating=8&#xa;price=950.00₽">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="102" />
+              <mxPoint x="380" y="216" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-36" edge="1" parent="4ptyutaTLRRNjzL9UeCB-45" source="4ptyutaTLRRNjzL9UeCB-5" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#6a9153;fontColor=#6a9153;fontSize=9;align=center;" target="4ptyutaTLRRNjzL9UeCB-23" value="[Visits]&#xa;date=2025-03-22&#xa;rating=9&#xa;price=1300.00₽">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-37" edge="1" parent="4ptyutaTLRRNjzL9UeCB-45" source="4ptyutaTLRRNjzL9UeCB-5" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.8;exitDx=0;exitDy=0;entryX=0;entryY=0.2;entryDx=0;entryDy=0;strokeColor=#6a9153;fontColor=#6a9153;fontSize=9;align=center;" target="4ptyutaTLRRNjzL9UeCB-25" value="[Visits]&#xa;date=2025-04-01&#xa;rating=8&#xa;price=700.00₽">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="202" />
+              <mxPoint x="390" y="446" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-38" edge="1" parent="4ptyutaTLRRNjzL9UeCB-45" source="4ptyutaTLRRNjzL9UeCB-7" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#6a9153;fontColor=#6a9153;fontSize=9;align=center;" target="4ptyutaTLRRNjzL9UeCB-27" value="[Visits]&#xa;date=2025-04-12&#xa;rating=10&#xa;price=1800.00₽">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-39" edge="1" parent="4ptyutaTLRRNjzL9UeCB-45" source="4ptyutaTLRRNjzL9UeCB-11" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;strokeColor=#6a9153;fontColor=#6a9153;fontSize=9;align=center;" target="4ptyutaTLRRNjzL9UeCB-27" value="[Visits]&#xa;date=2025-04-14&#xa;rating=10&#xa;price=1700.00₽">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="496" />
+              <mxPoint x="400" y="556" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-40" edge="1" parent="4ptyutaTLRRNjzL9UeCB-45" source="4ptyutaTLRRNjzL9UeCB-13" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#d79b00;fontColor=#d79b00;fontSize=9;align=center;" target="4ptyutaTLRRNjzL9UeCB-29" value="[Visits]&#xa;date=2025-04-16&#xa;rating=6&#xa;price=720.00₽">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-41" edge="1" parent="4ptyutaTLRRNjzL9UeCB-45" source="4ptyutaTLRRNjzL9UeCB-15" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#6a9153;fontColor=#6a9153;fontSize=9;align=center;" target="4ptyutaTLRRNjzL9UeCB-31" value="[Visits]&#xa;date=2025-04-22&#xa;rating=9&#xa;price=1550.00₽">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-42" edge="1" parent="4ptyutaTLRRNjzL9UeCB-45" source="4ptyutaTLRRNjzL9UeCB-17" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#6a9153;fontColor=#6a9153;fontSize=9;align=center;" target="4ptyutaTLRRNjzL9UeCB-33" value="[Visits]&#xa;date=2025-04-24&#xa;rating=8&#xa;price=1300.00₽">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-43" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=11;fontColor=#333333;" value="Легенда:" vertex="1">
+          <mxGeometry height="30" width="350" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="4ptyutaTLRRNjzL9UeCB-44" parent="4ptyutaTLRRNjzL9UeCB-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=10;align=left;spacingLeft=8;" value="— зелёный: rating ≥ 8 (высокая оценка)&#xa;— оранжевый: rating ≤ 6 (низкая оценка)" vertex="1">
+          <mxGeometry height="45" width="350" y="910" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="jFo4lKejFFTvmsts_kYi" name="recommends">
+    <mxGraphModel dx="1703" dy="1043" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-37" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=15;fontStyle=1;" value="Recommends: Viewer → Viewer (зритель рекомендует театр другому зрителю)" vertex="1">
+          <mxGeometry height="30" width="900" x="330" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Иванов Иван" vertex="1">
+          <mxGeometry height="30" width="190" x="330" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=15;align=left;spacingLeft=8;" value="id=1, 25 лет, Москва" vertex="1">
+          <mxGeometry height="28" width="190" x="330" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Петров Пётр" vertex="1">
+          <mxGeometry height="30" width="190" x="330" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=15;align=left;spacingLeft=8;" value="id=2, 30 лет, Москва" vertex="1">
+          <mxGeometry height="28" width="190" x="330" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Сидорова Анна" vertex="1">
+          <mxGeometry height="30" width="190" x="330" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=15;align=left;spacingLeft=8;" value="id=3, 22 года, СПб" vertex="1">
+          <mxGeometry height="28" width="190" x="330" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Кузнецов Сергей" vertex="1">
+          <mxGeometry height="30" width="190" x="330" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=15;align=left;spacingLeft=8;" value="id=4, 35 лет, Москва" vertex="1">
+          <mxGeometry height="28" width="190" x="330" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Смирнова Ольга" vertex="1">
+          <mxGeometry height="30" width="190" x="330" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=15;align=left;spacingLeft=8;" value="id=5, 28 лет, Казань" vertex="1">
+          <mxGeometry height="28" width="190" x="330" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Васильев Дмитрий" vertex="1">
+          <mxGeometry height="30" width="190" x="330" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=15;align=left;spacingLeft=8;" value="id=6, 40 лет, Москва" vertex="1">
+          <mxGeometry height="28" width="190" x="330" y="1270" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Николаева Елена" vertex="1">
+          <mxGeometry height="30" width="190" x="330" y="1380" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=15;align=left;spacingLeft=8;" value="id=7, 27 лет, СПб" vertex="1">
+          <mxGeometry height="28" width="190" x="330" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Морозов Алексей" vertex="1">
+          <mxGeometry height="30" width="190" x="330" y="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-53" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=15;align=left;spacingLeft=8;" value="id=8, 33 года, Москва" vertex="1">
+          <mxGeometry height="28" width="190" x="330" y="1550" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-54" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Фёдорова Мария" vertex="1">
+          <mxGeometry height="30" width="190" x="330" y="1660" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=15;align=left;spacingLeft=8;" value="id=9, 29 лет, Казань" vertex="1">
+          <mxGeometry height="28" width="190" x="330" y="1690" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Попов Николай" vertex="1">
+          <mxGeometry height="30" width="190" x="330" y="1800" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=15;align=left;spacingLeft=8;" value="id=10, 45 лет, Москва" vertex="1">
+          <mxGeometry height="28" width="190" x="330" y="1830" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-58" edge="1" parent="1" source="XyxfwGUXKTp-rpyxF9XH-39" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#6a9153;fontSize=15;" target="XyxfwGUXKTp-rpyxF9XH-40" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-59" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=15;fontColor=#6a9153;align=left;" value="[Recommends]&#xa;date=2025-04-01&#xa;comment=Отличные постановки классики" vertex="1">
+          <mxGeometry height="50" width="260" x="490" y="608" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-60" edge="1" parent="1" source="XyxfwGUXKTp-rpyxF9XH-41" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#6a9153;fontSize=15;" target="XyxfwGUXKTp-rpyxF9XH-42" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-61" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=15;fontColor=#6a9153;align=left;" value="[Recommends]&#xa;date=2025-04-02&#xa;comment=Советую сходить на оперу" vertex="1">
+          <mxGeometry height="50" width="260" x="480" y="748" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-62" edge="1" parent="1" source="XyxfwGUXKTp-rpyxF9XH-43" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#6a9153;fontSize=15;" target="XyxfwGUXKTp-rpyxF9XH-44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-63" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=15;fontColor=#6a9153;align=left;" value="[Recommends]&#xa;date=2025-04-03&#xa;comment=В Москве много хороших театров" vertex="1">
+          <mxGeometry height="50" width="260" x="490" y="888" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-64" edge="1" parent="1" source="XyxfwGUXKTp-rpyxF9XH-45" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#6a9153;fontSize=15;" target="XyxfwGUXKTp-rpyxF9XH-46" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-65" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=15;fontColor=#6a9153;align=left;" value="[Recommends]&#xa;date=2025-04-04&#xa;comment=Попробуй Ревизора" vertex="1">
+          <mxGeometry height="50" width="260" x="490" y="1028" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-66" edge="1" parent="1" source="XyxfwGUXKTp-rpyxF9XH-47" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#6a9153;fontSize=15;" target="XyxfwGUXKTp-rpyxF9XH-48" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-67" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=15;fontColor=#6a9153;align=left;" value="[Recommends]&#xa;date=2025-04-05&#xa;comment=Театр на Таганке впечатляет" vertex="1">
+          <mxGeometry height="50" width="260" x="500" y="1169" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-68" edge="1" parent="1" source="XyxfwGUXKTp-rpyxF9XH-49" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#6a9153;fontSize=15;" target="XyxfwGUXKTp-rpyxF9XH-50" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-69" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=15;fontColor=#6a9153;align=left;" value="[Recommends]&#xa;date=2025-04-06&#xa;comment=Мариинка — лучшая опера" vertex="1">
+          <mxGeometry height="50" width="260" x="490" y="1308" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-70" edge="1" parent="1" source="XyxfwGUXKTp-rpyxF9XH-51" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#6a9153;fontSize=15;" target="XyxfwGUXKTp-rpyxF9XH-52" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-71" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=15;fontColor=#6a9153;align=left;" value="[Recommends]&#xa;date=2025-04-07&#xa;comment=Посмотри Мастер и Маргарита" vertex="1">
+          <mxGeometry height="50" width="260" x="480" y="1448" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-72" edge="1" parent="1" source="XyxfwGUXKTp-rpyxF9XH-53" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#6a9153;fontSize=15;" target="XyxfwGUXKTp-rpyxF9XH-54" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-73" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=15;fontColor=#6a9153;align=left;" value="[Recommends]&#xa;date=2025-04-08&#xa;comment=Драма в МХАТе великолепна" vertex="1">
+          <mxGeometry height="50" width="260" x="480" y="1588" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-74" edge="1" parent="1" source="XyxfwGUXKTp-rpyxF9XH-55" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#6a9153;fontSize=15;" target="XyxfwGUXKTp-rpyxF9XH-56" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-75" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=15;fontColor=#6a9153;align=left;" value="[Recommends]&#xa;date=2025-04-09&#xa;comment=Рекомендую Ленком" vertex="1">
+          <mxGeometry height="50" width="260" x="480" y="1729" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-76" edge="1" parent="1" source="XyxfwGUXKTp-rpyxF9XH-39" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#d79b00;dashed=1;fontSize=15;" target="XyxfwGUXKTp-rpyxF9XH-43" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="584" />
+              <mxPoint x="850" y="864" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-77" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=15;fontColor=#d79b00;align=left;" value="[Recommends] 1→3&#xa;date=2025-04-10&#xa;comment=Анна разбирается в театре" vertex="1">
+          <mxGeometry height="50" width="260" x="870" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-78" edge="1" parent="1" source="XyxfwGUXKTp-rpyxF9XH-41" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#d79b00;dashed=1;fontSize=15;" target="XyxfwGUXKTp-rpyxF9XH-47" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="910" y="724" />
+              <mxPoint x="910" y="1144" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-79" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=15;fontColor=#d79b00;align=left;" value="[Recommends] 2→5&#xa;date=2025-04-11&#xa;comment=Ольга ищет комедии" vertex="1">
+          <mxGeometry height="50" width="260" x="930" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-80" edge="1" parent="1" source="XyxfwGUXKTp-rpyxF9XH-43" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#d79b00;dashed=1;fontSize=15;" target="XyxfwGUXKTp-rpyxF9XH-51" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="970" y="864" />
+              <mxPoint x="970" y="1424" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-81" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=15;fontColor=#d79b00;align=left;" value="[Recommends] 3→7&#xa;date=2025-04-12&#xa;comment=Елене понравится опера" vertex="1">
+          <mxGeometry height="50" width="260" x="990" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-82" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=15;fontColor=#333333;" value="Легенда:" vertex="1">
+          <mxGeometry height="30" width="590" x="330" y="1900" as="geometry" />
+        </mxCell>
+        <mxCell id="XyxfwGUXKTp-rpyxF9XH-83" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=15;align=left;spacingLeft=8;" value="— зелёный: основная цепочка рекомендаций (1→2→3→4→5→6→7→8→9→10)&#xa;- - оранжевый пунктир: дополнительные связи (1→3, 2→5, 3→7)" vertex="1">
+          <mxGeometry height="110" width="590" x="330" y="1930" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
